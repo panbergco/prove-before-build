@@ -1,0 +1,11 @@
+{
+  "name": "prove-before-build",
+  "version": "1.0.0",
+  "description": "Prove that a software optimization will actually hold and deliver its claimed gain in production before writing code: closed capacity budget, recurring scorecard, shadow candidate leaderboard, digital-twin replay, and code-to-log mechanism audit.",
+  "author": { "name": "panbergco", "url": "https://github.com/panbergco" },
+  "homepage": "https://github.com/panbergco/prove-before-build",
+  "repository": "https://github.com/panbergco/prove-before-build",
+  "license": "MIT",
+  "keywords": ["performance", "optimization", "throughput", "digital-twin", "observability", "reliability"],
+  "skills": "./skills/"
+}

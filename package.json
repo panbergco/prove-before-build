@@ -1,0 +1,9 @@
+{
+  "name": "prove-before-build",
+  "version": "1.0.0",
+  "description": "Prove that a software optimization will actually hold and deliver its claimed gain in production before writing code: closed capacity budget, recurring shipped-fix scorecard, shadow candidate leaderboard, digital-twin replay with false-block checks, and a code-to-log mechanism audit.",
+  "keywords": ["pi-package", "skill", "performance", "optimization", "engineering", "observability"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/panbergco/prove-before-build.git" },
+  "pi": { "skills": ["./skills"] }
+}

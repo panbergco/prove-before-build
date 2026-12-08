@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "prove-before-build",
+  "description": "Prove that a software optimization will actually hold and deliver its claimed gain in production before writing code: closed capacity budget, recurring scorecard, shadow candidate leaderboard, digital-twin replay, and code-to-log mechanism audit.",
+  "owner": { "name": "panbergco", "url": "https://github.com/panbergco" },
+  "plugins": [
+    {
+      "name": "prove-before-build",
+      "description": "Prove that a software optimization will actually hold and deliver its claimed gain in production before writing code: closed capacity budget, recurring scorecard, shadow candidate leaderboard, digital-twin replay, and code-to-log mechanism audit.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
